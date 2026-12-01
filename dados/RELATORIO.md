@@ -1,6 +1,6 @@
 # Passagens Azul com pontos
 
-Atualizado em 30/11/2026 10:46 (horário do servidor).
+Atualizado em 01/12/2026 02:49 (horário do servidor).
 
 ## VCP → REC
 
