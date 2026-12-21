@@ -1,11 +1,11 @@
 # Passagens Azul com pontos
 
-Atualizado em 20/12/2026 21:25 (horário do servidor).
+Atualizado em 21/12/2026 07:40 (horário do servidor).
 
 ## VCP → REC
 
 15/12/2026 a 22/12/2026 · alerta até 15.000 pontos · ou 20% abaixo da média
 
-> ⚠️ 20/12: O site respondeu HTTP 403 (Access Denied): acesso bloqueado.; 21/12: O site respondeu HTTP 403 (Access Denied): acesso bloqueado.; As primeiras 2 buscas falharam; as outras datas não foram tentadas.
+> ⚠️ 21/12: O site respondeu HTTP 403 (Access Denied): acesso bloqueado.; 22/12: O site respondeu HTTP 403 (Access Denied): acesso bloqueado.
 
 Ainda sem preços.
